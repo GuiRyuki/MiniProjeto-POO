@@ -1,5 +1,6 @@
-# MiniProjeto-POO
-Oficina Prática PBL — Plataforma de Apoio ao Estudo (**FecapStudy**).
+# FecapStudy — Plataforma de apoio ao estudo
+
+Projeto acadêmico em C# desenvolvido na oficina prática de programação orientada a objetos da FECAP. O domínio representa disciplinas, metas e sessões de estudo. A demonstração no console permite explorar as classes e seus comportamentos. A interface Windows Forms usa a API fornecida na oficina para enviar e consultar dados de estudo.
 
 ## Estrutura
 
