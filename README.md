@@ -2,6 +2,12 @@
 
 Projeto acadêmico em C# desenvolvido na oficina prática de programação orientada a objetos da FECAP. O domínio representa disciplinas, metas e sessões de estudo. A demonstração no console permite explorar as classes e seus comportamentos. A interface Windows Forms usa a API fornecida na oficina para enviar e consultar dados de estudo.
 
+## Demonstração no console
+
+![Missão 4 do FecapStudy: Pomodoro soma 130 XP, exercícios 110 XP e leitura 125 XP. Total de 365 XP.](docs/demo-console.svg)
+
+Trecho da execução da Missão 4, em que cada tipo de sessão calcula a pontuação de uma forma diferente.
+
 ## Estrutura
 
 ```
